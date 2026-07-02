@@ -7,14 +7,14 @@ Building intelligent solutions with AI, Machine Learning and Modern Web Technolo
 
 ---
 
-## 🚀 About Me
+##  About Me
 
-- 🎓 B.Tech Student (AI & Machine Learning)
-- 🌱 Currently learning **Machine Learning, Backend Development & DSA**
-- 💻 Building real-world AI and Full Stack projects
-- 🤝 Interested in Open Source Contributions
-- 🎯 Goal: AI/ML Engineer & Software Developer
-- 📫 Reach me at: **your-email@gmail.com**
+-  B.Tech Student (AI & Machine Learning)
+-  Currently learning **Machine Learning, Backend Development & DSA**
+-  Building real-world AI and Full Stack projects
+-  Interested in Open Source Contributions
+-  Goal: AI/ML Engineer & Software Developer
+-  Reach me at: ghildiyalnitin067@gmail.com
 
 ---
 
@@ -55,23 +55,23 @@ Git • GitHub • VS Code • Postman
 
 ---
 
-## 🌟 Featured Projects
+##  Featured Projects
 
-### 🌲 BioGuard
+###  BioGuard
 AI-powered forest monitoring platform using Machine Learning, React, Node.js and MongoDB.
 
-### 📝 Notes Web App
+###  Notes Web App
 Full Stack notes application built using Express, EJS and MongoDB.
 
-### ♟️ Multiplayer Chess
+###  Multiplayer Chess
 Real-time multiplayer chess game using Socket.IO and Chess.js.
 
-### 🎬 MovieFlix
+###  MovieFlix
 Movie streaming platform built with React and TMDB API.
 
 ---
 
-## 📈 Current Goals
+##  Current Goals
 
 ✔ Master Machine Learning
 
@@ -83,15 +83,6 @@ Movie streaming platform built with React and TMDB API.
 
 ---
 
-## 📊 GitHub Stats
-
-![](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight)
-
-![](https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight)
-
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight)
-
----
 
 ## 💡 Quote
 
