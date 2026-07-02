@@ -51,7 +51,7 @@ Building intelligent solutions with AI, Machine Learning and Modern Web Technolo
 
 ### Tools
 
-Git • GitHub • VS Code • Postman
+Git • GitHub • VS Code • 
 
 ---
 
